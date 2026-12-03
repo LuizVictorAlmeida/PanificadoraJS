@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panificadora JS — Pães Frescos, Bolos Caseiros &amp; Encomendas | Rua Luís Góis, 304</title>
+  <meta
+    name="description"
+    content="Panificadora JS na Rua Luís Góis, 304 — Vila Mariana / Saúde. Aberta todos os dias das 6h às 22h. Pães quentinhos, bolos caseiros, tortas, salgados e encomendas pelo WhatsApp (11) 96608-7316."
+  />
+  <meta name="theme-color" content="#5a0a1e" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand">
+        <img src="img/logo-js.png" alt="Logo Pães e Doces Panificadora JS" width="46" height="46" class="brand-logo" />
+        <span class="brand-copy">
+          <strong>Panificadora JS</strong>
+          <small>Pães &amp; Doces · Desde Sempre no Bairro</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#vitrine">Nossa Vitrine</a>
+        <a href="#encomendas">Encomendas &amp; Festas</a>
+        <a href="#historia">Massa Artesanal</a>
+        <a href="#local">Rua Luís Góis, 304</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#encomendas" class="btn btn-primary btn-sm">Fazer Encomenda</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <div class="mobile-nav-inner">
+        <a href="#vitrine">Pães, Bolos &amp; Sucos</a>
+        <a href="#encomendas">Encomendas de Bolos &amp; Kits</a>
+        <a href="#historia">Nossa Tradição</a>
+        <a href="#local">Endereço &amp; Horário</a>
+        <a href="#encomendas" class="btn btn-primary">Encomendar pelo WhatsApp</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="topo">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="live-status" id="liveStatus">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="statusText">Todos os dias · 06h às 22h · Rua Luís Góis, 304</span>
+          </div>
+
+          <h1 class="hero-title">
+            Pão quentinho, bolo caseiro e o <em>carinho</em> da padaria de bairro.
+          </h1>
+
+          <p class="hero-lead">
+            Na Rua Luís Góis, 304 — pertinho do Metrô Santa Cruz. Fornadas frescas do amanhecer até
+            as 22h, bolos secos irresistíveis, sucos naturais e encomendas sob medida para sua festa
+            ou café da empresa.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#encomendas" class="btn btn-primary">Encomendar Bolo ou Kit Festa</a>
+            <a href="#vitrine" class="btn btn-outline">Ver Vitrine &amp; Sabores</a>
+          </div>
+
+          <div class="hero-facts">
+            <div><strong>06h às 22h</strong><span>Seg. a Domingo</span></div>
+            <div><strong>WhatsApp Direto</strong><span>(11) 96608-7316</span></div>
+            <div><strong>Telefone Fixo</strong><span>(11) 2275-8441</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="bakery-frame">
+            <img src="img/hero-paes.jpg" alt="Pães artesanais fresquinhos saindo do forno na Panificadora JS" width="1400" height="933" fetchpriority="high" />
+            <div class="bakery-badge">
+              <span>Fornada Fresca</span>
+              <strong>Rua Luís Góis, 304</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showcase -->
+    <section class="section vitrine-section" id="vitrine">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Direto do Forno &amp; Confeitaria</p>
+            <h2 class="section-title">O que os vizinhos mais amam na <em>Panificadora JS</em>.</h2>
+          </div>
+          <p class="section-desc">
+            Receitas tradicionais com sabor de casa — do café da manhã rápido antes do trabalho ao
+            bolo da tarde em família.
+          </p>
+        </div>
+
+        <div class="vitrine-grid">
+          <article class="vitrine-card">
+            <img src="img/bolo-caseiro.jpg" alt="Bolos caseiros frescos da Panificadora JS" loading="lazy" />
+            <div class="vitrine-body">
+              <span class="vitrine-tag">Campeões de Venda</span>
+              <h3>Bolos Caseiros da Casa</h3>
+              <p>Aipim cremoso, caçarola com queijo, chocolate fofinho, laranja, cenoura e fubá — fresquinhos todo dia.</p>
+            </div>
+          </article>
+
+          <article class="vitrine-card">
+            <img src="img/croissant-vitrine.jpg" alt="Pães, folhados e salgados quentinhos" loading="lazy" />
+            <div class="vitrine-body">
+              <span class="vitrine-tag">Padaria &amp; Salgados</span>
+              <h3>Pães Frescos &amp; Folhados</h3>
+              <p>Pão francês crocante a toda hora, pão de queijo quentinho, croissants, tortas salgadas e salgadinhos de festa.</p>
+            </div>
+          </article>
+
+          <article class="vitrine-card">
+            <img src="img/cafe-manha.jpg" alt="Café fresquinho e sucos naturais da Panificadora JS" loading="lazy" />
+            <div class="vitrine-body">
+              <span class="vitrine-tag">Lanchonete &amp; Sucos</span>
+              <h3>Café na Chapa &amp; Sucos Naturais</h3>
+              <p>Pingado cremoso, pão na chapa com requeijão e sucos naturais de maracujá, manga, morango, abacaxi e goiaba.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Artisanal Story (using their real kneading photo!) -->
+    <section class="section story-section" id="historia">
+      <div class="container story-grid">
+        <div class="story-media">
+          <img src="img/massa-artesanal.jpg" alt="Mãos do padeiro sovando massa fresca na Panificadora JS" loading="lazy" />
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow">Tradição na Vila Mariana &amp; Saúde</p>
+          <h2 class="section-title">Feito à mão, todo santo dia, das <em>6h às 22h</em>.</h2>
+          <p>
+            A Panificadora JS faz parte da rotina de quem mora e trabalha entre a Rua Luís Góis,
+            Santa Cruz e Saúde. Nosso segredo nunca mudou: massa trabalhada com cuidado, ingredientes
+            de confiança e atendimento de quem conhece o cliente pelo nome.
+          </p>
+          <a href="#encomendas" class="btn btn-primary">Fazer Encomenda pelo WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Order Form (Design Spell) -->
+    <section class="section order-section" id="encomendas">
+      <div class="container order-grid">
+        <div class="order-intro">
+          <p class="eyebrow eyebrow--gold">Encomendas &amp; Coffee Break</p>
+          <h2 class="section-title section-title--light">
+            Aniversário, reunião ou café especial? <em>Encomende sem fila</em>.
+          </h2>
+          <p class="order-lead">
+            Escolha abaixo o que você precisa e a data de retirada. Nossa equipe confirma tudo
+            diretamente no WhatsApp <strong>(11) 96608-7316</strong>.
+          </p>
+        </div>
+
+        <form class="order-form" id="jsOrderForm" novalidate>
+          <h3>Solicitar Orçamento / Encomenda</h3>
+
+          <div class="field">
+            <label for="oName">Seu nome</label>
+            <input type="text" id="oName" placeholder="Ex.: Patrícia Souza" required />
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="oType">O que deseja encomendar?</label>
+              <select id="oType">
+                <option value="Bolo Confeitado para Aniversário">Bolo Confeitado (Aniversário)</option>
+                <option value="Bolos Caseiros (Aipim / Caçarola / Chocolate / Laranja)">Bolos Caseiros</option>
+                <option value="Cento de Salgados & Docinhos">Cento de Salgados &amp; Docinhos</option>
+                <option value="Kit Festa Completo">Kit Festa Completo</option>
+                <option value="Coffee Break Corporativo / Pães de Metro">Coffee Break / Pão de Metro</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="oQty">Quantidade / Tamanho</label>
+              <select id="oQty">
+                <option value="Para até 10 pessoas">Para até 10 pessoas</option>
+                <option value="Para 15 a 25 pessoas" selected>Para 15 a 25 pessoas</option>
+                <option value="Para 30 a 50 pessoas">Para 30 a 50 pessoas</option>
+                <option value="Quero ajuda para calcular">Quero ajuda para calcular</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="oDate">Data da retirada</label>
+              <input type="date" id="oDate" required />
+            </div>
+            <div class="field">
+              <label for="oNotes">Sabor preferido / Detalhes</label>
+              <input type="text" id="oNotes" placeholder="Ex.: Brigadeiro com morango, retirar às 15h" />
+            </div>
+          </div>
+
+          <p class="form-err" id="oErr" role="alert"></p>
+          <button type="submit" class="btn btn-primary btn-full">Enviar Encomenda no WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section class="section local-section" id="local">
+      <div class="container local-box">
+        <div>
+          <p class="eyebrow">Venha Tomar Um Café Conosco</p>
+          <h2 class="section-title">Rua Luís Góis, 304 — Vila Mariana / Saúde</h2>
+          <p class="local-desc">
+            Aberto todos os dias das 06h às 22h · Fixo: (11) 2275-8441 · WhatsApp: (11) 96608-7316
+          </p>
+        </div>
+        <div class="local-btns">
+          <a href="https://www.google.com/maps/search/?api=1&query=Rua+Luis+Gois+304+Sao+Paulo" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Abrir no Google Maps
+          </a>
+          <a href="https://wa.me/5511966087316" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            Chamar no WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Panificadora JS — Pães e Doces</strong> · Rua Luís Góis, 304 — São Paulo, SP</p>
+      <p>© 2026 Panificadora JS — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5511966087316?text=Ol%C3%A1%20Panificadora%20JS!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20uma%20encomenda." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="WhatsApp Panificadora JS">
+    WhatsApp · (11) 96608-7316
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
